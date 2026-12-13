@@ -255,3 +255,11 @@ GitHub Pages 최종 커밋·공개 파일 대조·공개 전체 사이트맵 검
 - Every500source XML/ZIP/own form/official citation/issuing/adoption/application/reuse/date/duplicate independently checked.28pre:16actual table-form layouts omitted at source positions,12plain certificates/register/signatures retained. Seven annexes link actual parent clauses and private future-amendment limits;one official award procedure linked to its governmental authority and signature. The inspected23MB passport ZIP contributes only193716-byte XML;172JPEGs unextracted/unpublished,generic guard unchanged.
 - Exact child commit: 4c0c8cc241ab31d12386f0fd852c2f922571cd06.
 - Cards/order/dates/18mainHTML,sitemap source list,robots and292index entries remain byte-identical. Same de02leaf expands2005→2505URLs without duplicate cards/maps. EverynewHTML retains4publisher integrations/GTMnoscript/stablebookloader/localguard. No national completeness,present force,human legal review,actualad delivery or search indexing certification.
+
+## 2026-12-14 — Connect verified German capacity split3
+
+- New world-law-de-03 contains500source records/505HTML:496retained normative bodies,3actual-source absences and1source-noindex-policy exclusion. All selected public files and exactGit/Pages verified before integration; sources remain distinct from complete translations. Both prior German repositories and all11catalog descriptors/pins unchanged. Germany5100distinct sources/5112renderings/5127HTML across3repos.
+- Existing world-law-portal app card owns the new child; no duplicate card. App dates/order/content and18HTML routes remain byte-identical. All292previous sitemap entries preserved;293-entry index adds the new505-URL leaf, sitemap-main adds its5verified landing routes, robots retains prior policies/maps.
+-4publisher tags/GTMnoscript,stable central banner/local guard and exact source/edition/omission notices preserved. Partial non-authentic text reproduction; no national completeness,current force,human legal review,actual ad delivery or indexing guarantee.
+
+Verified child: bc0a837f58ba03a2bdae9111a3abcee389f7fb33
