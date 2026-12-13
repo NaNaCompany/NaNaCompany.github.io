@@ -263,3 +263,11 @@ GitHub Pages 최종 커밋·공개 파일 대조·공개 전체 사이트맵 검
 -4publisher tags/GTMnoscript,stable central banner/local guard and exact source/edition/omission notices preserved. Partial non-authentic text reproduction; no national completeness,current force,human legal review,actual ad delivery or indexing guarantee.
 
 Verified child: bc0a837f58ba03a2bdae9111a3abcee389f7fb33
+
+## 2026-12-14 — Record500 more verified German source records
+
+- Existing world-law-de-03 adds500records:497retained bodies/3actual-source absent excerpts;local1000records/1005HTML. Exact child/rootGit/Pages and public entities checked before recording the new verification pin. Germany5600source identities/5612renderings/5627HTML,5436preferred body records/164excerpts. Earlier source/history/processing/equal-publication records and12old catalog descriptors remain unchanged.
+- Only the existing grouped repository verification pin/release note changes. App content/dates/order,18directory routes,all293sitemap addresses,main URL list and robots policies remain byte-identical;existingde03leaf now1005URLs. No duplicate app card.
+-4publisher integrations/noscript,centralbookloader/localguard and source/edition/omission notices retained. No national completeness,current force,human legal review,actual ad delivery or indexing guarantee.
+
+Verified child commit: bc3f064ad3476eba29597fd7449e49112af6f532
