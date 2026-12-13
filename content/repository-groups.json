@@ -103,6 +103,26 @@
           },
           "verified_commit": "58e6c345ad9e11ad5ee1d5bb0f5814018a9dcf3f",
           "verified_on": "2026-12-13"
+        },
+        {
+          "id": "world-law-i18n-01",
+          "status": "published",
+          "url": "https://nanalab.kr/world-law-i18n-01/",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es",
+            "de",
+            "fr",
+            "ru",
+            "pt"
+          ],
+          "language_paths": {
+            "ko": ""
+          },
+          "verified_commit": "ea780dd19f2226b382be2a2125534c685813497f",
+          "verified_on": "2026-12-13"
         }
       ]
     }

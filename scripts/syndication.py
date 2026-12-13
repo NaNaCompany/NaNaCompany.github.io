@@ -158,7 +158,7 @@ def app_record(app):
         row['image'] = image
     if app.get('image_credit'):
         row['image_credit'] = app['image_credit']
-    for key in ['repository', 'languages', 'kind']:
+    for key in ['repository', 'languages', 'kind', 'translation_hub_url', 'translation_language_urls']:
         if key in app:
             row[key] = app[key]
     if app.get('languages'):

@@ -280,6 +280,7 @@ Sitemap: https://nanalab.kr/wilders-says/sitemap-posts-01.xml
 Sitemap: https://nanalab.kr/windows-error-guide/sitemap.xml
 Sitemap: https://nanalab.kr/word-merge/sitemap.xml
 Sitemap: https://nanalab.kr/workday-calendar/sitemap.xml
+Sitemap: https://nanalab.kr/world-law-i18n-01/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-jp-01/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-jp-02/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-jp-03/sitemap.xml

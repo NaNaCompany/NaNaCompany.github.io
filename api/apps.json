@@ -3925,6 +3925,17 @@
         "zh",
         "es"
       ],
+      "translation_hub_url": "https://nanalab.kr/world-law-i18n-01/ko/",
+      "translation_language_urls": {
+        "ko": "https://nanalab.kr/world-law-i18n-01/ko/",
+        "en": "https://nanalab.kr/world-law-i18n-01/en/",
+        "zh": "https://nanalab.kr/world-law-i18n-01/zh/",
+        "es": "https://nanalab.kr/world-law-i18n-01/es/",
+        "de": "https://nanalab.kr/world-law-i18n-01/de/",
+        "fr": "https://nanalab.kr/world-law-i18n-01/fr/",
+        "ru": "https://nanalab.kr/world-law-i18n-01/ru/",
+        "pt": "https://nanalab.kr/world-law-i18n-01/pt/"
+      },
       "language_urls": {
         "ko": "https://nanalab.kr/world-law-portal/",
         "en": "https://nanalab.kr/world-law-portal/en/",

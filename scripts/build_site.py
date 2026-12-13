@@ -178,10 +178,15 @@ def app_card(app, index):
                   f' · <a href="{escape(photo["license_url"], quote=True)}" target="_blank" rel="license noopener noreferrer">{escape(photo["license"])}</a>'
                   f'</p><p>{escape(photo["modifications"])}</p></details>')
     action = '템플릿 보기' if app.get('kind') == 'template' else '앱 열기'
+    translation = ''
+    if hub := app.get('translation_hub_url'):
+        assert urlsplit(hub).scheme == 'https', 'Translation hub requires HTTPS'
+        translation = (f'<a class="card-translation-link" href="{escape(hub, quote=True)}" target="_blank" rel="noopener noreferrer" '
+                       f'aria-label="{name} 기계번역">기계번역 <span aria-hidden="true">↗</span></a>')
     return _shared_book_banner((f'''<article class="directory-card" data-category="{category}" data-name="{name}" data-app-id="{app_id}">
       <a class="card-visual tone-{index % 5}" href="{url}" target="_blank" rel="noopener noreferrer" tabindex="-1" aria-hidden="true"><span class="visual-symbol">{symbol}</span>{image}</a>
       <div class="card-copy"><span class="card-category">{category}</span><h3><a href="{url}" target="_blank" rel="noopener noreferrer">{name}</a></h3><p>{escape(app['description'])}</p>
-      {credit}<div class="card-bottom"><span>{'개발 템플릿' if app.get('kind') == 'template' else 'Web app'}</span><a href="{url}" target="_blank" rel="noopener noreferrer" aria-label="{name} {action}">{action} <span aria-hidden="true">↗</span></a></div></div></article>'''))
+      {credit}<div class="card-bottom"><span>{'개발 템플릿' if app.get('kind') == 'template' else 'Web app'}</span>{translation}<a href="{url}" target="_blank" rel="noopener noreferrer" aria-label="{name} {action}">{action} <span aria-hidden="true">↗</span></a></div></div></article>'''))
 
 
 def directory(apps):

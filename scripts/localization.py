@@ -98,7 +98,7 @@ class LocalizedHTML(HTMLParser):
             target = value
             if key in {'placeholder', 'aria-label', 'alt', 'title'}:
                 target = self.translated(value)
-                for ending in ['앱 열기', '템플릿 보기']:
+                for ending in ['앱 열기', '템플릿 보기', '기계번역']:
                     if target.endswith(' ' + ending):
                         target = target[:-len(ending)] + self.ui[ending]
             elif tag == 'a' and key == 'href':
@@ -170,7 +170,10 @@ def build_localized_pages(outputs, apps, card_renderer):
                     target = app.get('url', SITE + '/' + app['id'] + '/')
                     if language in app.get('languages', []):
                         target = target.rstrip('/') + '/' + app.get('language_paths', {}).get(language, language + '/')
-                    page = page.replace(card_renderer(app, index), card_renderer({**app, **translated, 'url': target}, index))
+                    localized_app = {**app, **translated, 'url': target}
+                    if hubs := app.get('translation_language_urls'):
+                        localized_app['translation_hub_url'] = hubs.get(language, hubs.get('en', app['translation_hub_url']))
+                    page = page.replace(card_renderer(app, index), card_renderer(localized_app, index))
                 page = ''.join(LocalizedHTML(page, language, catalog, route).parts)
                 page = re.sub(r'<title>.*?</title>', f'<title>{escape(catalog["titles"][route])} | NaNa Lab</title>', page, count=1, flags=re.S)
                 for attribute, key in [('name="description"', 'description'), ('property="og:description"', 'description'),
