@@ -206,3 +206,8 @@ GitHub Pages 최종 커밋·공개 파일 대조·공개 전체 사이트맵 검
 
 - Existing world-law-portal German child now points to verified commit 7c2db4a2da173c4a3b8bfebd9c81e0ad4df51f0d with1100 original-language snapshots/1105 HTML and a direct leaf sitemap. Exact child and parent Pages/HTTP checks completed before updating this verification pin.
 - No app card, app JSON/date/order,18 homepage/directory HTML routes, language routes, sitemap source records, root sitemap entries or design changed. Existing291-map discovery reaches the updated1105-URL German leaf. All publisher integrations, banner, source/edition/omission notices checked; prior600 original pages and catalog pins retained. No national completeness, legal-force, browser rendering or indexing guarantee.
+
+## 2026-12-13 — Verify500 additional German source pages
+
+- Existing world-law-portal German child now points to verified commit b9974edccd706e093effda0f9c98e960c4ee6b4e with1600 selected official-source snapshots/1605 HTML (including individually labelled source excerpts and three factual-only headings) and a direct leaf sitemap. Exact child and parent Pages/HTTP checks completed before updating this verification pin.
+- No app card, app JSON/date/order,18 homepage/directory HTML routes, language routes, sitemap source records, root sitemap entries or design changed. Existing291-map discovery reaches the updated1605-URL German leaf. All publisher integrations, banner, source/edition/omission notices checked; prior1100 original pages and catalog pins retained. No national completeness, legal-force, browser rendering or indexing guarantee.
