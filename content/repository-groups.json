@@ -8,8 +8,15 @@
           "id": "world-law-kr-acts",
           "status": "published",
           "url": "https://nanalab.kr/world-law-kr-acts/",
-          "languages": ["ko", "en", "zh", "es"],
-          "language_paths": {"ko": ""},
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "language_paths": {
+            "ko": ""
+          },
           "verified_commit": "f7a110c659c71ea689a0557d125c905c6fe1eb14",
           "verified_on": "2026-10-25"
         },
@@ -17,8 +24,15 @@
           "id": "world-law-kr-orders",
           "status": "published",
           "url": "https://nanalab.kr/world-law-kr-orders/",
-          "languages": ["ko", "en", "zh", "es"],
-          "language_paths": {"ko": ""},
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "language_paths": {
+            "ko": ""
+          },
           "verified_commit": "cb2287a629776739101face4ae6ad0edaba913ba",
           "verified_on": "2026-10-25"
         },
@@ -26,8 +40,15 @@
           "id": "world-law-jp-01",
           "status": "published",
           "url": "https://nanalab.kr/world-law-jp-01/",
-          "languages": ["ko", "en", "zh", "es"],
-          "language_paths": {"ko": ""},
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "language_paths": {
+            "ko": ""
+          },
           "verified_commit": "36f9a13ea6851e0257927a488a532bf178dd2d29",
           "verified_on": "2026-11-11"
         },
@@ -35,10 +56,33 @@
           "id": "world-law-jp-02",
           "status": "published",
           "url": "https://nanalab.kr/world-law-jp-02/",
-          "languages": ["ko", "en", "zh", "es"],
-          "language_paths": {"ko": ""},
-          "verified_commit": "4f5198973aaeb55cadd37054d525642195358697",
-          "verified_on": "2026-11-11"
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "language_paths": {
+            "ko": ""
+          },
+          "verified_commit": "48e69913b81647417b84eb4a66688770871eab7c",
+          "verified_on": "2026-12-13"
+        },
+        {
+          "id": "world-law-jp-03",
+          "status": "published",
+          "url": "https://nanalab.kr/world-law-jp-03/",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "language_paths": {
+            "ko": ""
+          },
+          "verified_commit": "d8e3ff2592e5e6263c15ed5146b672f773010c14",
+          "verified_on": "2026-12-13"
         },
         {
           "id": "world-law-de",

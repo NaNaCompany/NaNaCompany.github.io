@@ -167,3 +167,9 @@ GitHub Pages 최종 커밋·공개 파일 대조·공개 전체 사이트맵 검
 - 앱의 언어별 leaf 지도 9개를 메인 인덱스와 robots에 직접 연결. 앱 sitemap.xml 인덱스를 중첩하지 않음. 메인 URL 목록에 검증된 언어별 landing 8개 추가. RSS·JSON Feed·공개 앱 API 갱신.
 - 앱 커밋 fca2e22ba518bfb5e4a72ec77b17ac9e43e4eb62, 동일 SHA Pages built 및 workflow43160428043 success. 전체 배포 산출물 45,845개 파일 SHA 대조 통과, 9개 언어/14개 제품군의 대표 공개 파일431개 대조 통과. app 회귀11개·전HTML 원문/번역/태그/언어 전환·1,635,615개 내부 링크·생성파일 재빌드 검증 통과.
 - 원문 카탈로그와 기존 메인 디자인·다른 앱 기록은 보존. 브라우저 접근 비활성화로 실제 화면/모바일 실측은 미검증. 검증 상세와 최종 메인 배포 readback은 workspace .tools/error-code-i18n-20261112/ 및 UpdateQue.md에 기록.
+
+## 2026-12-13 — Connect the verified JP03 law shard
+
+- Added world-law-jp-03 to the existing world-law-portal repository group after commit d8e3ff2592e5e6263c15ed5146b672f773010c14 was Pages built and all 521 public files matched committed bytes. Its 500 law snapshots and four interface routes are covered by the new leaf sitemap.
+- Kept the existing app card, original app dates, ordering and all app catalog bytes. Added four child landing routes and one leaf reference to the sitemap index/robots discovery. Existing route metadata is retained.
+- Build freshness, split-repository tests, nine-language localization, syndication, JavaScript syntax/interactions and all 288 sitemap leaves passed. The full local workspace coverage check remains limited by the existing absent world-law-kr-acts, world-law-kr-orders and world-law-de checkouts; its assertions were preserved.
