@@ -87,6 +87,22 @@
         {
           "id": "world-law-de",
           "status": "preparing"
+        },
+        {
+          "id": "world-law-jp-04",
+          "status": "published",
+          "url": "https://nanalab.kr/world-law-jp-04/",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "language_paths": {
+            "ko": ""
+          },
+          "verified_commit": "58e6c345ad9e11ad5ee1d5bb0f5814018a9dcf3f",
+          "verified_on": "2026-12-13"
         }
       ]
     }

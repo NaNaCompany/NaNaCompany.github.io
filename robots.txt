@@ -283,6 +283,7 @@ Sitemap: https://nanalab.kr/workday-calendar/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-jp-01/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-jp-02/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-jp-03/sitemap.xml
+Sitemap: https://nanalab.kr/world-law-jp-04/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-kr-acts/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-kr-orders/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-portal/sitemap.xml
