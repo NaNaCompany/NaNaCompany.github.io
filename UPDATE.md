@@ -221,3 +221,9 @@ GitHub Pages 최종 커밋·공개 파일 대조·공개 전체 사이트맵 검
 
 - Existing German child verification points to faf96211d2b03d11e633f31cb628fa3a5b34d9c7 after exact child and parent Pages/HTTP checks.2100 distinct official-source snapshots/2112 rendering records/2117 HTML, including12 preserved processing corrections.2079 preferred retained normative bodies/21 labelled source-only excerpts, including4 factual-only headings. All1612 older law/rendering pages and five older catalogs preserved.
 -22 source-bound pre cases reviewed:11 tables and2 formulas omitted,9 textual form/list cases retained. Official statutory/ordinance annex adoption and2 state-agreement publication facts preserved. Four publisher tags/noscript, shared banner and local guard maintained. App cards/order/dates,18 main routes and all existing291 sitemap addresses unchanged. No national completeness, current force or indexing guarantee.
+
+## 2026-12-14 — Register verified German capacity split2
+
+- world-law-de-02 d961bdde239c35b666b3f9f9c9413ec2359df8fe exact Pages and every1027 public file verified before registration;500 new source records/505 HTML with498 normative bodies and2 source-only excerpts. Existing world-law-de and its2112 rendering records/six catalogs remain unchanged. Germany totals2600 distinct sources/2612 renderings/2622 HTML across2 repositories.
+- Existing world-law-portal app card owns the new child repository; no duplicate app card. App dates/order/content and18 HTML routes are byte-identical. Existing291 sitemap entries preserved, index292 entries adds the new505-URL leaf; sitemap-main adds only its5 verified language landing routes. Root robots advertises the new map and preserves prior policies/maps.
+- Four publisher integrations/noscript, stable book banner/local guard, source/edition and explicit omission notices preserved. Official-source partial reproduction, no national completeness/current force, human legal review, actual ad delivery or indexing guarantee.

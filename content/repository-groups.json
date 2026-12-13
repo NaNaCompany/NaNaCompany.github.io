@@ -102,6 +102,23 @@
           "verified_on": "2026-12-14"
         },
         {
+          "id": "world-law-de-02",
+          "status": "published",
+          "url": "https://nanalab.kr/world-law-de-02/",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es",
+            "de"
+          ],
+          "language_paths": {
+            "ko": ""
+          },
+          "verified_commit": "d961bdde239c35b666b3f9f9c9413ec2359df8fe",
+          "verified_on": "2026-12-14"
+        },
+        {
           "id": "world-law-jp-04",
           "status": "published",
           "url": "https://nanalab.kr/world-law-jp-04/",
