@@ -271,3 +271,10 @@ Verified child: bc0a837f58ba03a2bdae9111a3abcee389f7fb33
 -4publisher integrations/noscript,centralbookloader/localguard and source/edition/omission notices retained. No national completeness,current force,human legal review,actual ad delivery or indexing guarantee.
 
 Verified child commit: bc3f064ad3476eba29597fd7449e49112af6f532
+
+## 2026-12-14 — Record500 further verified German source records
+
+- Existingde03adds500records:493retained bodies/6actual source absences/1bilingual-table policy exclusion;1500records/1505HTML. Germany6100source identities/6112renderings/6127HTML,5929preferred bodies/171excerpts. Historical1919constitution and different1987country scopes explicitly labelled. Exact child/rootGit,Pages and public entities checked before updating the verification pin.
+- Prior13catalog descriptors/rawpins,all history/source dates,maincards/order/dates/18HTML,293sitemap addresses,main URL list and robots remain unchanged. Only existing grouped verification pin and this release note change.4tags/noscript/banner/localguard retained. No national completeness,currentforce,humanlegalreview,ad delivery or indexing guarantee.
+
+Verified child commit: 43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee
