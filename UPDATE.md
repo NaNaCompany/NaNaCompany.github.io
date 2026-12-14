@@ -303,3 +303,8 @@ Verified UScommit: cbf7cb1904bdbbda7717c6798cae8278e912a40d
 
 - Existing world-law-us grouped source updated to 12d40d4b78c289c66ef3f3cc16fbc14dd2651beb after child221publicfiles and parent20publicfiles passed exactGit/Pages/canonicalHTTP verification. Added58Title3own statutory sections;97owncode sections/101HTMLtotal.6empty repealed placeholders and24note-contained sections are not new body pages. SourceOLRCOnline@119-154,ownenactment/scopedreuse/official58HTML/XML/body/projection/edition/duplicates reviewed. No nationalcompleteness/currentforce/humanreview/ad delivery/indexing guarantee.
 - Existing card IDs/dates/order/appsJSON/18HTML,all257source rows/order,294sitemap addresses,1480mainURLmetadata androbots remain byte-identical. ExistingUSsitemapleaf expands43to101URLs;no newcard or duplicate source. All4publisher integrations/noscript/stablebookbanner/localguard retained.
+
+## 2026-12-14 — Expand verified original English U.S. Code source
+
+- Existing world-law-us grouped source updated to 2f9fccd9e2b68aaad429fbd8396cbe88a48da130 after child318publicfiles and parent20publicfiles passed exactGit/Pages/canonicalHTTP verification. Added47Title4own statutory sections;144owncode sections/148HTMLtotal.4note-contained sections are not new body pages. SourceOLRCOnline@119-154,ownenactment/scopedreuse/official47HTML/XML/body/projection/edition/duplicates reviewed. No nationalcompleteness/currentforce/humanreview/ad delivery/indexing guarantee.
+- Existing card IDs/dates/order/appsJSON/18HTML,all257source rows/order,294sitemap addresses,1480mainURLmetadata androbots remain byte-identical. ExistingUSsitemapleaf expands101to148URLs;no newcard or duplicate source. All4publisher integrations/noscript/stablebookbanner/localguard retained.
