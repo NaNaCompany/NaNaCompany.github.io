@@ -296,3 +296,4 @@ Sitemap: https://nanalab.kr/zelenskyy-says/sitemap-main.xml
 Sitemap: https://nanalab.kr/zelenskyy-says/sitemap-posts-01.xml
 Sitemap: https://nanalab.kr/zuckerberg-says/sitemap-main.xml
 Sitemap: https://nanalab.kr/zuckerberg-says/sitemap-posts-01.xml
+Sitemap: https://nanalab.kr/world-law-us/sitemap.xml

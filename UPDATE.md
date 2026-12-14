@@ -292,3 +292,9 @@ Verified child commit: 6b57be4ea7aaf632ca8ab000bcd91e31458a733a
 - Prior15descriptors/rawpins/all histories/partialconstitution/scope distinctions preserved. Existing293sitemap addresses/mainURLlist/robots/cards/order/dates/18HTML remain unchanged;de03leaf grows1560to1563URLs. Only existing grouped verification pin/release note change.4tags/noscript/banner/localguard retained. No currentforce,nationalcompleteness,humanlegalreview,ad delivery or indexing guarantee.
 
 Verified child commit: 19af0520cd4e079ca1c9ce1e42eba78daa8caa20
+
+## 2026-12-14 — Connect original English U.S. Code sections
+
+- Added the published world-law-us repository beneath the existing world-law-portal app and its verified leaf sitemap. The39own Title1sections,43HTML pages and103public files passed source,Git,exactPages and actualHTTPS entity checks before connection. Source:OLRCOnline@119-154. Fourteen note-contained section elements do not inflate the page count.
+- All existing appcards,IDs,dates,order and18HTML routes remain unchanged. Preserved all293prior sitemap entries,the metadata for1476mainURLs,and the exact previous group/source records and ordering. The sitemap index has294entries;four new USlanguage landings bring the mainURLlist to1480. No duplicate appcard. All four publisher integrations,GTMnoscript,stable central book banner and local-host guard retained. No national completeness,current-force,human legal-review,ad-delivery or indexing certification.
+Verified UScommit: cbf7cb1904bdbbda7717c6798cae8278e912a40d

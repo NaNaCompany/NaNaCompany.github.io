@@ -1124,6 +1124,11 @@
       "additional_urls": [
         "https://nanalab.kr/zuckerberg-says/sitemap-posts-01.xml"
       ]
+    },
+    {
+      "app_id": "world-law-us",
+      "url": "https://nanalab.kr/world-law-us/sitemap.xml",
+      "directory_app_id": "world-law-portal"
     }
   ],
   "supplemental": []
