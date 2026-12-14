@@ -285,3 +285,10 @@ Verified child commit: 43de64a9e4f6c80ffb1b5b23f28e98bb0af055ee
 - Prior14catalogdescriptors/rawpins,all original histories/dates/WRVpartialconstitution/1987country-scope distinctions,maincards/order/dates/18HTML,293map addresses/mainURLlist/robots remain unchanged. Only existing grouped verification pin and release note change.4tags/noscript/banner/localguard retained. No currentforce,humanlegalreview,ad delivery or indexing guarantee.
 
 Verified child commit: 6b57be4ea7aaf632ca8ab000bcd91e31458a733a
+
+## 2026-12-14 — Record3reviewed official-announcement recoveries
+
+-3separate processing corrections recover own official announcement wording from source-bound XMLmarkup;all prior officialsource/edition facts and oldHTML unchanged. Germany6155source identities/6170renderings/6185HTML,5984preferred bodies/171excerpts including17factual headings;15processing corrections,no newsource IDs/legal amendments. Exact child/rootGit/Pages/publicentities checked first.
+- Prior15descriptors/rawpins/all histories/partialconstitution/scope distinctions preserved. Existing293sitemap addresses/mainURLlist/robots/cards/order/dates/18HTML remain unchanged;de03leaf grows1560to1563URLs. Only existing grouped verification pin/release note change.4tags/noscript/banner/localguard retained. No currentforce,nationalcompleteness,humanlegalreview,ad delivery or indexing guarantee.
+
+Verified child commit: 19af0520cd4e079ca1c9ce1e42eba78daa8caa20
