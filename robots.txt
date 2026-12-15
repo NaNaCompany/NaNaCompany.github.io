@@ -303,3 +303,4 @@ Sitemap: https://nanalab.kr/world-law-us-04/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-us-05/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-us-06/sitemap.xml
 Sitemap: https://nanalab.kr/world-law-us-07/sitemap.xml
+Sitemap: https://nanalab.kr/world-law-i18n-02/sitemap.xml
