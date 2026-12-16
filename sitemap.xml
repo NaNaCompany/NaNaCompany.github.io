@@ -832,16 +832,22 @@
     <loc>https://nanalab.kr/workday-calendar/sitemap.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://nanalab.kr/world-law-de/sitemap.xml</loc>
-  </sitemap>
-  <sitemap>
     <loc>https://nanalab.kr/world-law-de-02/sitemap.xml</loc>
   </sitemap>
   <sitemap>
     <loc>https://nanalab.kr/world-law-de-03/sitemap.xml</loc>
   </sitemap>
   <sitemap>
+    <loc>https://nanalab.kr/world-law-de/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://nanalab.kr/world-law-directory-02/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
     <loc>https://nanalab.kr/world-law-i18n-01/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://nanalab.kr/world-law-i18n-02/sitemap.xml</loc>
   </sitemap>
   <sitemap>
     <loc>https://nanalab.kr/world-law-jp-01/sitemap.xml</loc>
@@ -865,22 +871,10 @@
     <loc>https://nanalab.kr/world-law-portal/sitemap.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://nanalab.kr/world-meeting-time/sitemap.xml</loc>
+    <loc>https://nanalab.kr/world-law-uk-02/sitemap.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://nanalab.kr/zelenskyy-says/sitemap-main.xml</loc>
-  </sitemap>
-  <sitemap>
-    <loc>https://nanalab.kr/zelenskyy-says/sitemap-posts-01.xml</loc>
-  </sitemap>
-  <sitemap>
-    <loc>https://nanalab.kr/zuckerberg-says/sitemap-main.xml</loc>
-  </sitemap>
-  <sitemap>
-    <loc>https://nanalab.kr/zuckerberg-says/sitemap-posts-01.xml</loc>
-  </sitemap>
-  <sitemap>
-    <loc>https://nanalab.kr/world-law-us/sitemap.xml</loc>
+    <loc>https://nanalab.kr/world-law-uk/sitemap.xml</loc>
   </sitemap>
   <sitemap>
     <loc>https://nanalab.kr/world-law-us-02/sitemap.xml</loc>
@@ -901,18 +895,27 @@
     <loc>https://nanalab.kr/world-law-us-07/sitemap.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://nanalab.kr/world-law-i18n-02/sitemap.xml</loc>
-  </sitemap>
-  <sitemap>
     <loc>https://nanalab.kr/world-law-us-08/sitemap.xml</loc>
-  </sitemap>
-  <sitemap>
-    <loc>https://nanalab.kr/world-law-directory-02/sitemap.xml</loc>
   </sitemap>
   <sitemap>
     <loc>https://nanalab.kr/world-law-us-09/sitemap.xml</loc>
   </sitemap>
   <sitemap>
-    <loc>https://nanalab.kr/world-law-uk/sitemap.xml</loc>
+    <loc>https://nanalab.kr/world-law-us/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://nanalab.kr/world-meeting-time/sitemap.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://nanalab.kr/zelenskyy-says/sitemap-main.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://nanalab.kr/zelenskyy-says/sitemap-posts-01.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://nanalab.kr/zuckerberg-says/sitemap-main.xml</loc>
+  </sitemap>
+  <sitemap>
+    <loc>https://nanalab.kr/zuckerberg-says/sitemap-posts-01.xml</loc>
   </sitemap>
 </sitemapindex>

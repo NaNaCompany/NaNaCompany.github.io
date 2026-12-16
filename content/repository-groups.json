@@ -364,7 +364,7 @@
             "zh": "zh/",
             "es": "es/"
           },
-          "verified_commit": "f5e693ba7fee8d74719c476a96e6073e78fd2db2",
+          "verified_commit": "c78a73f52c74a90bf47df7a2183c2d8ebff5b684",
           "verified_on": "2026-12-17"
         },
         {
@@ -403,6 +403,25 @@
             "es": "es/"
           },
           "verified_commit": "ab3a67849c918ebea5a07bdb62981fd75c66f62b",
+          "verified_on": "2026-12-17"
+        },
+        {
+          "id": "world-law-uk-02",
+          "status": "published",
+          "url": "https://nanalab.kr/world-law-uk-02/",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "language_paths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "verified_commit": "f689e2ce134737f5e4946cee412fbef8f0d84a03",
           "verified_on": "2026-12-17"
         }
       ]
