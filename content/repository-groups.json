@@ -345,7 +345,26 @@
             "zh": "zh/",
             "es": "es/"
           },
-          "verified_commit": "30533cd93c752c9960ee5d8ff6231fc52ccaa671",
+          "verified_commit": "7aac64b04e6b49ae87bbfa2d1623a376ca20efe7",
+          "verified_on": "2026-12-16"
+        },
+        {
+          "id": "world-law-directory-02",
+          "status": "published",
+          "url": "https://nanalab.kr/world-law-directory-02/",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "language_paths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "verified_commit": "31280e8b8d1435392a114acc670eb905ea2124fe",
           "verified_on": "2026-12-16"
         }
       ]
