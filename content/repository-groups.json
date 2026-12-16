@@ -364,8 +364,8 @@
             "zh": "zh/",
             "es": "es/"
           },
-          "verified_commit": "9b6a55b7e573a828b92414b698096b9443a976f2",
-          "verified_on": "2026-12-16"
+          "verified_commit": "9678369a6c7f8cbb42888eee535d952fb8cb3310",
+          "verified_on": "2026-12-17"
         },
         {
           "id": "world-law-us-09",
@@ -383,8 +383,8 @@
             "zh": "zh/",
             "es": "es/"
           },
-          "verified_commit": "295a72c86fa04454cba9932712d3bbb24aa89a2c",
-          "verified_on": "2026-12-16"
+          "verified_commit": "b28cd0a2fd25975b52b950f930bb17f5e5147da6",
+          "verified_on": "2026-12-17"
         }
       ]
     }
