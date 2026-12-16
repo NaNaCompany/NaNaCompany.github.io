@@ -364,7 +364,7 @@
             "zh": "zh/",
             "es": "es/"
           },
-          "verified_commit": "3129c3d2fa79bcc8fae491623b5d9521deb5c2e3",
+          "verified_commit": "f4fa300962c9f2c7a26c1e684a074486e34de7ff",
           "verified_on": "2026-12-17"
         },
         {
@@ -402,7 +402,7 @@
             "zh": "zh/",
             "es": "es/"
           },
-          "verified_commit": "3448c2580267b5c937f8a4912664995bb6df0502",
+          "verified_commit": "fde338b75f9cd7942a757c1a1b0218ed654089f2",
           "verified_on": "2026-12-17"
         }
       ]
