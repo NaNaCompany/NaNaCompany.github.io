@@ -364,7 +364,26 @@
             "zh": "zh/",
             "es": "es/"
           },
-          "verified_commit": "31280e8b8d1435392a114acc670eb905ea2124fe",
+          "verified_commit": "5856f146ef1219ca1fed0b7fb073f756e3341c7c",
+          "verified_on": "2026-12-16"
+        },
+        {
+          "id": "world-law-us-09",
+          "status": "published",
+          "url": "https://nanalab.kr/world-law-us-09/",
+          "languages": [
+            "ko",
+            "en",
+            "zh",
+            "es"
+          ],
+          "language_paths": {
+            "ko": "",
+            "en": "en/",
+            "zh": "zh/",
+            "es": "es/"
+          },
+          "verified_commit": "6330509ae05d3c132fa1e545069e190798042136",
           "verified_on": "2026-12-16"
         }
       ]
