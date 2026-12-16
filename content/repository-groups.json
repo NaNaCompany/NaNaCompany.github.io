@@ -326,7 +326,7 @@
             "ru": "ru/",
             "pt": "pt/"
           },
-          "verified_commit": "bdbd43bb29a09c9d8900e7293ec822ab6e1f536f",
+          "verified_commit": "a03999ac2b5eda01fea52e937eb9ad466d5dc173",
           "verified_on": "2026-12-16"
         },
         {
@@ -345,7 +345,7 @@
             "zh": "zh/",
             "es": "es/"
           },
-          "verified_commit": "56063cb83498d8eba73e04b02f73f71aa56dceec",
+          "verified_commit": "7cbba5940b0ca54b6113e3dc9d9c8e944c613fc4",
           "verified_on": "2026-12-16"
         }
       ]
