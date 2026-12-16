@@ -1179,6 +1179,11 @@
       "app_id": "world-law-us-09",
       "url": "https://nanalab.kr/world-law-us-09/sitemap.xml",
       "directory_app_id": "world-law-portal"
+    },
+    {
+      "app_id": "world-law-uk",
+      "url": "https://nanalab.kr/world-law-uk/sitemap.xml",
+      "directory_app_id": "world-law-portal"
     }
   ],
   "supplemental": []
