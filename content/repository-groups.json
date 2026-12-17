@@ -326,7 +326,7 @@
             "ru": "ru/",
             "pt": "pt/"
           },
-          "verified_commit": "bd0232ad1ba61456c11c6dffb8bf5f4cc4153ac2",
+          "verified_commit": "2a429e9e212c69f6cb75b987a590dc28caa136dc",
           "verified_on": "2026-12-17"
         },
         {
@@ -364,7 +364,7 @@
             "zh": "zh/",
             "es": "es/"
           },
-          "verified_commit": "a2aee04849d224590f9a98235297149d469f4a5f",
+          "verified_commit": "e62b8f4ea6c66a67e29a7ca6dc5876f1e4e0cd8b",
           "verified_on": "2026-12-17"
         },
         {
@@ -421,7 +421,7 @@
             "zh": "zh/",
             "es": "es/"
           },
-          "verified_commit": "066dd4567e45d6036f8e9d79d0f950932fe76136",
+          "verified_commit": "420bfdb1c6f4cba91c11c4633b89c6a6b0e57774",
           "verified_on": "2026-12-17"
         }
       ]
